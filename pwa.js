@@ -7,7 +7,7 @@
   var SHOW_NEWS=false;
 
   var P=location.pathname;
-  var cur=/azmoon/.test(P)?"ex":/articles/.test(P)?"ar":/interview/.test(P)?"iv":/news/.test(P)?"nw":"rs";
+  var cur=/azmoon/.test(P)?"ex":/articles/.test(P)?"ar":/interview/.test(P)?"iv":/checklist/.test(P)?"ck":/news/.test(P)?"nw":"rs";
   var low=cur==="rs"?116:76;
   var css='.bn{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;background:#111;border-top:3px solid #ffc800;padding-bottom:env(safe-area-inset-bottom,0px)}'
   +'.bn a{flex:1;text-align:center;color:#bbb;text-decoration:none;font-weight:700;font-size:.74rem;padding:7px 0 6px;line-height:1.5}'
@@ -46,7 +46,7 @@
   +'.dr small{margin-top:auto;padding-top:16px;color:#999;font-size:.75rem;line-height:1.8}'
   +'.inexam .mb{display:none}';
   var ms=document.createElement("style");ms.textContent=mcss;document.head.appendChild(ms);
-  var items=[["index.html","rs","📄","رزومه‌ساز"],["azmoon.html","ex","📝","آزمون‌های آمادگی"],["articles.html","ar","📚","مقالات"],["interview.html","iv","🎤","شبیه‌ساز مصاحبه"]];
+  var items=[["index.html","rs","📄","رزومه‌ساز"],["azmoon.html","ex","📝","آزمون‌های آمادگی"],["articles.html","ar","📚","مقالات"],["interview.html","iv","🎤","شبیه‌ساز مصاحبه"],["checklist.html","ck","✅","چک‌لیست مدارک"]];
   if(SHOW_NEWS)items.push(["news.html","nw","📢","آگهی‌ها"]);
   var mh='<div class="dv" id="dv"></div><aside class="dr" id="dr" aria-label="منوی سایت"><div class="dh"><img src="logo.png" alt="گرگان جاب"><b>گرگان جاب</b><button type="button" id="dx" aria-label="بستن منو">×</button></div>';
   items.forEach(function(it){mh+='<a href="'+it[0]+'"'+(cur===it[1]?' class="on"':'')+'><span>'+it[2]+'</span>'+it[3]+'</a>'});

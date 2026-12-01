@@ -129,6 +129,41 @@ h2{font-size:20px;font-weight:900}
 .mix div{background:var(--accs);border-radius:12px;padding:8px 12px;font-size:13px}
 .mix b{color:var(--acc)}
 .mini{font-style:normal;font-size:11px;color:var(--mute);margin-top:2px;line-height:1.6}
+
+.rc{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 8px 28px rgba(15,23,42,.07);animation:in .4s both}
+.rch{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;font-size:17px;font-weight:900}
+.rk{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.rk div{background:var(--accs);border-radius:14px;padding:10px 4px;text-align:center;font-size:12.5px}
+.rk b{display:block;font-size:22px;color:var(--acc)}
+.fl2{display:inline-block;animation:flame 1.2s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes flame{0%,100%{transform:scale(1) rotate(-4deg)}50%{transform:scale(1.2) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){.fl2{animation:none}}
+.wk{display:flex;gap:6px;justify-content:center;margin:14px 0 4px}
+.wd{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--mute)}
+.wd.on{background:var(--y);border-color:#111;color:#111;font-weight:900}
+.rcn{text-align:center;font-size:13px;color:var(--mute);margin-bottom:4px}
+.rx{font:inherit;background:none;border:0;color:var(--mute);font-size:12px;cursor:pointer;text-decoration:underline;padding:0}
+.sb{display:inline-block;margin-top:14px;background:var(--accs);border:1px solid var(--acc);color:var(--acc);border-radius:20px;padding:4px 16px;font-weight:900;font-size:15px}
+.sh{display:block;margin:12px auto 0;background:#111;color:#ffc800}
+.ov{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(16px + env(safe-area-inset-bottom,0px))}
+.ov img{max-height:64vh;max-width:100%;border-radius:16px}
+.ov .btn.g{color:#fff;border-color:#888}
+
+.bgs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.bg2{font:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:8px 2px;cursor:pointer;color:var(--mute);filter:grayscale(1);opacity:.55;transition:.2s}
+.bg2 span{display:block;font-size:26px;line-height:1.5}
+.bg2 small{display:block;font-size:11px;line-height:1.5}
+.bg2.on{filter:none;opacity:1;border-color:var(--acc);background:var(--accs);color:var(--ink)}
+.bg2.sel{outline:2px solid var(--acc)}
+.lvb{background:var(--y);color:#111;border-radius:20px;padding:0 12px;font-size:13px;font-weight:800}
+.rw2{margin-top:14px;border:1px solid var(--acc);background:var(--accs);border-radius:16px;padding:12px 14px;text-align:right;font-size:14px;animation:pop .5s both}
+.rw2>b{color:var(--acc)}
+.rw2 .up{margin-top:6px;font-weight:900}
+.nb{display:flex;gap:10px;align-items:center;margin-top:8px;background:var(--card);border-radius:12px;padding:8px 10px;animation:pop .6s both}
+.nb>span{font-size:30px}.nb small{display:block;color:var(--mute);font-size:12px;line-height:1.6}
+@keyframes pop{0%{opacity:0;transform:scale(.8)}70%{transform:scale(1.04)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rw2,.nb{animation:none}}
+.dots .flg{border-color:var(--bad);color:var(--bad);background:var(--bads)}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -138,7 +173,7 @@ h2{font-size:20px;font-weight:900}
 <meta name="apple-mobile-web-app-title" content="گرگان جاب">
 </head>
 <body>
-<header class="hdr"><a href="https://www.instagram.com/gorganjob/" target="_blank" rel="noopener" aria-label="Gorgan Job"><img class="lg2" src="logo.png" width="64" height="64" alt="گرگان جاب" style="border-radius:50%"></a>آزمون‌های آمادگی استخدامی گرگان جاب<small>تمرین کن، نتیجه را ببین، برای مصاحبه آماده شو</small><nav><a class="nv" href="index.html">📄 رزومه‌ساز رایگان</a><a class="nv nv2" href="articles.html">📚 مقالات</a></nav></header>
+<header class="hdr"><a href="https://www.instagram.com/gorganjob/" target="_blank" rel="noopener" aria-label="Gorgan Job"><img class="lg2" src="logo.png" width="64" height="64" alt="گرگان جاب" style="border-radius:50%"></a>آزمون‌های آمادگی استخدامی گرگان جاب<small>تمرین کن، نتیجه را ببین، برای مصاحبه آماده شو</small><nav><a class="nv" href="index.html">📄 رزومه‌ساز رایگان</a><a class="nv nv2" href="articles.html">📚 مقالات</a><a class="nv nv2" href="checklist.html">✅ چک‌لیست مدارک</a></nav></header>
 <div class="wrap" id="app"></div>
 <footer class="foot">این آزمون با دقت و هدف آمادگی داوطلبان استخدام، <b>توسط تیم گرگان جاب</b> تهیه و تنظیم شده است.<br>© گرگان جاب · همه حقوق محفوظ است<br>اینستاگرام: <a href="https://instagram.com/gorganjob" target="_blank" rel="noopener">@gorganjob</a></footer>
 <script>
@@ -762,14 +797,14 @@ function start(){
   function card(id){return '<button class="cc" data-f="'+id+'"><span class="ci">'+ICON[id]+'</span><b>'+NAME[id]+'</b><small>'+fa(pool(id).length)+' سوال</small><em class="mini">'+[1,2,3].map(function(d){return fa(pool(id).filter(function(q){return q.d===d}).length)+' '+DL[d]}).join(' · ')+'</em></button>'}
   app.innerHTML='<section class="hh"><div class="eyebrow">گرگان جاب</div><h1>آزمون‌های آمادگی استخدامی</h1><p>آزمون‌های عمومی مشترک برای همه مشاغل و آزمون‌های تخصصی هر رشته، با سه سطح دشواری، پاسخ تشریحی و نمودار تحلیل نتیجه.</p>'
   +'<div class="kp"><div><b>'+fa(Object.keys(NAME).length)+'</b>دسته آزمون</div><div><b>'+fa(BANK.length)+'</b>سوال</div><div><b>۳</b>سطح دشواری</div></div></section>'
-  +'<button class="mk" id="mk"><span class="ci">🎯</span><span><b>آزمون جامع استخدامی (شبیه‌ساز)</b><small>۲۰ سوال تصادفی از هوش، زبان، کامپیوتر و دانش عمومی با تایمر کلی؛ شبیه آزمون واقعی</small></span></button>'
+  +reportCard()+levelCard()+'<button class="mk" id="mk"><span class="ci">🎯</span><span><b>آزمون جامع استخدامی (شبیه‌ساز)</b><small>۲۰ سوال تصادفی از هوش، زبان، کامپیوتر و دانش عمومی با تایمر کلی؛ شبیه آزمون واقعی</small></span></button>'
   +GROUPS.map(function(g){return '<h2 class="sec">'+g.t+'<small>'+g.s+'</small></h2><div class="cg">'+g.ids.map(card).join("")+'</div>'}).join("");
   [].forEach.call(app.querySelectorAll(".cc"),function(b){b.onclick=function(){pick(b.dataset.f)}});
-  document.getElementById("mk").onclick=pickMock;
+  document.getElementById("mk").onclick=pickMock;bindReport();
 }
 var nq=20;
 function pick(id){
-  sel=id;lvl=0;mock=false;nq=20;window.scrollTo(0,0);
+  sel=id;lvl=0;mock=false;nq=20;neg=false;window.scrollTo(0,0);
   var all=pool(id);
   function sub(){return lvl?all.filter(function(q){return q.d===lvl}):all}
   function cnt(d){return d?all.filter(function(q){return q.d===d}).length:all.length}
@@ -779,18 +814,21 @@ function pick(id){
     +'<div class="lv">'+[0,1,2,3].map(function(d){return '<button class="fb'+(d===lvl?" on":"")+'" data-d="'+d+'"'+(cnt(d)?"":" disabled")+'>'+(d?DL[d]:"همه سطوح")+' <small>('+fa(cnt(d))+')</small></button>'}).join("")+'</div>'
     +'<p class="mute" style="margin-top:16px">تعداد سوال آزمون (سوال‌ها هر بار تصادفی انتخاب می‌شوند)</p>'
     +'<div class="lv">'+[10,20,30,0].map(function(c){return '<button class="fb'+(c===nq?" on":"")+'" data-n="'+c+'"'+(c&&c>av?" disabled":"")+'>'+(c?fa(c)+' سوال':"همه ("+fa(av)+")")+'</button>'}).join("")+'</div>'
+    +'<p class="mute" style="margin-top:16px">نمره منفی (هر پاسخ غلط یک‌سوم نمره کم می‌کند)</p><div class="lv"><button class="fb'+(neg?"":" on")+'" data-neg="0">خاموش</button><button class="fb'+(neg?" on":"")+'" data-neg="1">روشن</button></div>'
     +'<div class="info"><div><b>'+fa(n)+'</b>سوال</div><div><b>'+fa(Math.ceil(n*75/60))+'</b>دقیقه</div><div><b>۴</b>گزینه</div></div><button class="btn" id="go">شروع آزمون</button></div>';
     [].forEach.call(app.querySelectorAll(".fb[data-d]"),function(b){b.onclick=function(){lvl=+b.dataset.d;draw()}});
     [].forEach.call(app.querySelectorAll(".fb[data-n]"),function(b){b.onclick=function(){nq=+b.dataset.n;draw()}});
+    [].forEach.call(app.querySelectorAll(".fb[data-neg]"),function(b){b.onclick=function(){neg=b.dataset.neg==="1";draw()}});
     document.getElementById("bk").onclick=start;
     document.getElementById("go").onclick=function(){Q=shuf(sub()).slice(0,n);mock=false;begin()};
   }
   draw();
 }
 function pickMock(){
-  mock=true;window.scrollTo(0,0);
+  mock=true;neg=true;window.scrollTo(0,0);
   app.innerHTML='<div class="card hero"><button class="bk" id="bk">→ بازگشت به دسته‌ها</button><div class="ic">🎯</div><h1>آزمون جامع استخدامی</h1><p class="mute">شبیه‌ساز آزمون واقعی: سوال‌ها هر بار به‌صورت تصادفی و ترکیبی انتخاب می‌شوند و یک تایمر کلی دارید.</p>'
   +'<div class="mix">'+MIX.map(function(m){return '<div>'+NAME[m[0]]+': <b>'+fa(m[1])+' سوال</b></div>'}).join("")+'</div>'
+  +'<p class="mute" style="margin-bottom:6px">شرایط شبیه آزمون واقعی: تایمر کلی، <b>نمره منفی (هر غلط یک‌سوم نمره کم می‌کند)</b>، نقشه سوال‌ها و علامت‌گذاری برای مرور.</p>'
   +'<div class="info"><div><b>'+fa(20)+'</b>سوال</div><div><b>'+fa(25)+'</b>دقیقه</div><div><b>۳</b>سطح مخلوط</div></div><button class="btn" id="go">شروع آزمون جامع</button></div>';
   document.getElementById("bk").onclick=start;
   document.getElementById("go").onclick=function(){Q=mockSet();mock=true;begin()};
@@ -815,7 +853,7 @@ function oldStart(){
   +'<button class="btn" id="go">شروع آزمون</button></div>';
   document.getElementById("go").onclick=begin;
 }
-function begin(){document.body.className="inexam";
+function begin(){document.body.className="inexam";__rec=null;flags=[];
   cur=0;ans=Q.map(function(){return null});left=TOTAL=Q.length*75;clearInterval(iv);
   iv=setInterval(function(){left--;var t=document.getElementById("tm");if(t){t.textContent=mmss(left);t.className="time"+(left<60?" low":"")}if(left<=0)finish()},1000);
   quiz();
@@ -826,16 +864,18 @@ function quiz(){
   +'<div class="prog"><i style="width:'+(done/Q.length*100)+'%"></i></div>'
   +'<p class="q" dir="auto">'+q.q+'</p>'
   +q.o.map(function(o,k){return '<button class="opt'+(ans[cur]===k?" sel":"")+'" data-k="'+k+'" dir="auto"><i>'+L[k]+'</i>'+o+'</button>'}).join("")
+  +'<div style="text-align:center;margin-top:6px"><button class="fb'+(flags[cur]?" on":"")+'" id="flg">🚩 '+(flags[cur]?"علامت‌گذاری شد":"علامت‌گذاری برای مرور")+'</button></div>'
   +'<div class="nav"><button class="btn g" id="pv"'+(cur===0?" disabled":"")+'>قبلی</button>'
   +(cur===Q.length-1?'<button class="btn" id="fn">پایان آزمون</button>':'<button class="btn" id="nx">بعدی</button>')+'</div>'
-  +'<div class="dots">'+Q.map(function(_,k){return '<button data-j="'+k+'" class="'+(ans[k]!==null?"done ":"")+(k===cur?"now":"")+'">'+fa(k+1)+'</button>'}).join("")+'</div></div>';
+  +'<div class="dots">'+Q.map(function(_,k){return '<button data-j="'+k+'" class="'+(ans[k]!==null?"done ":"")+(flags[k]?"flg ":"")+(k===cur?"now":"")+'">'+fa(k+1)+'</button>'}).join("")+'</div></div>';
   [].forEach.call(app.querySelectorAll(".opt"),function(b){b.onclick=function(){ans[cur]=+b.dataset.k;quiz()}});
   [].forEach.call(app.querySelectorAll(".dots button"),function(b){b.onclick=function(){cur=+b.dataset.j;quiz()}});
   document.getElementById("pv").onclick=function(){cur--;quiz()};
+  document.getElementById("flg").onclick=function(){flags[cur]=!flags[cur];quiz()};
   var nx=document.getElementById("nx");if(nx)nx.onclick=function(){cur++;quiz()};
   var fn=document.getElementById("fn");if(fn)fn.onclick=function(){
-    var un=ans.filter(function(a){return a===null}).length;
-    if(un&&!confirm(fa(un)+" سوال بی‌پاسخ مانده است. آزمون پایان یابد؟"))return;
+    var un=ans.filter(function(a){return a===null}).length,fc=flags.filter(Boolean).length;
+    if((un||fc)&&!confirm((un?fa(un)+" سوال بی‌پاسخ":"")+(un&&fc?" و ":"")+(fc?fa(fc)+" سوال علامت‌دار":"")+" دارید. آزمون پایان یابد؟"))return;
     finish();
   };
 }
@@ -861,23 +901,203 @@ function chartHTML(ok,bad,no){
   return h;
 }
 function finish(){document.body.className="";
-  clearInterval(iv);
+  clearInterval(iv);var used=Math.max(0,TOTAL-left);
   var ok=0,no=0;ans.forEach(function(a,k){if(a===null)no++;else if(a===Q[k].a)ok++});
-  var bad=Q.length-ok-no,pct=Math.round(ok/Q.length*100);
+  var bad=Q.length-ok-no,raw=Math.round(ok/Q.length*100),pct=neg?Math.max(0,Math.round((ok-bad/3)/Q.length*100)):raw;
+  var pr=recordResult(ok,bad,no,pct);
   var msg=pct>=80?"عالی بود! 👏":pct>=50?"خوب بود، کمی بیشتر تمرین کنید 💪":"نیاز به تمرین بیشتر دارید، ناامید نشوید 🌱";
   app.innerHTML='<div class="card score"><h2>نتیجه آزمون</h2><div class="ring"><svg width="130" height="130"><circle class="bg" cx="65" cy="65" r="50"/><circle class="fg" id="fg" cx="65" cy="65" r="50" style="stroke-dashoffset:314"/></svg><b>'+fa(pct)+'٪</b></div>'
   +'<p style="font-weight:700">'+msg+'</p><div class="stats"><span style="color:var(--ok)">✔ '+fa(ok)+' درست</span><span style="color:var(--bad)">✘ '+fa(bad)+' نادرست</span><span class="mute">○ '+fa(no)+' بی‌پاسخ</span></div>'
-  +'<div style="margin-top:18px"><button class="btn g" id="again">دسته‌های آزمون</button> <button class="btn" id="retry">تکرار این آزمون</button></div></div>'
-  +chartHTML(ok,bad,no)+'<h2 style="margin:22px 4px 0">پاسخ‌های صحیح</h2>'
+  +streakBanner(pr)+'<div style="margin-top:18px"><button class="btn g" id="again">دسته‌های آزمون</button> <button class="btn" id="retry">تکرار این آزمون</button></div></div>'
+  +finalCard(ok,bad,no,raw,pct,used)+chartHTML(ok,bad,no)+'<h2 style="margin:22px 4px 0">پاسخ‌های صحیح</h2>'
   +Q.map(function(q,k){
     var u=ans[k],yours=u===null?'<div class="ans no">پاسخ شما: بی‌پاسخ</div>':(u===q.a?'':'<div class="ans bad">پاسخ شما: '+L[u]+') '+q.o[u]+'</div>');
     return '<div class="rv"><div class="n">سوال '+fa(k+1)+' · '+q.c+' · '+DL[q.d]+'</div><p dir="auto">'+q.q+'</p>'+yours+'<div class="ans ok">پاسخ صحیح: '+L[q.a]+') '+q.o[q.a]+'</div><div class="ex">'+q.e+'</div></div>';
   }).join("")+'<div class="promo">این آزمون توسط <b>تیم گرگان جاب</b> تهیه شده است.<br>برای مشاهده فرصت‌های شغلی تازه در گرگان و گلستان، گرگان جاب را در اینستاگرام دنبال کنید: <a href="https://instagram.com/gorganjob" target="_blank" rel="noopener">@gorganjob</a> 🌿<br><a href="index.html">📄 رزومه‌ات را هم با رزومه‌ساز رایگان گرگان جاب بساز</a></div>';
   setTimeout(function(){var f=document.getElementById("fg");if(f)f.style.strokeDashoffset=314-314*pct/100},100);
   document.getElementById("again").onclick=function(){start()};
+  document.getElementById("shr").onclick=function(){shareStory(pct,ok,bad,no,pr)};
   document.getElementById("retry").onclick=function(){window.scrollTo(0,0);if(mock)Q=mockSet();begin()};
   window.scrollTo(0,0);
 }
+/* ===== کارنامه شخصی + استریک + سطح و نشان ===== */
+var PK="gj_prog_v1",WD=["ی","د","س","چ","پ","ج","ش"],__rec=null,neg=false,flags=[];
+var LV=[[0,"تازه‌کار"],[100,"تمرین‌کننده"],[250,"تلاشگر"],[500,"آماده رقابت"],[900,"متخصص"],[1500,"استاد آزمون"],[2500,"افسانه گرگان"]];
+function lvOf(x){var i=0;LV.forEach(function(l,k){if(x>=l[0])i=k});var nx=LV[i+1];return{i:i+1,name:LV[i][1],cur:x-LV[i][0],need:nx?nx[0]-LV[i][0]:0,max:!nx,to:nx?nx[0]-x:0}}
+function ivCount(){try{return JSON.parse(localStorage.getItem("gj_interview")||"[]").length}catch(e){return 0}}
+function tsum(d){var n=0;Object.keys(d.t).forEach(function(l){n+=d.t[l].n});return n}
+var BD=[
+{id:"first",i:"🎯",t:"اولین قدم",d:"اولین آزمونت را کامل کن",f:function(d){return d.c>=1}},
+{id:"s3",i:"🔥",t:"سه‌روزه",d:"۳ روز پشت‌سرهم تمرین کن",f:function(d,s){return s.best>=3}},
+{id:"s7",i:"⚡",t:"هفت‌روزه",d:"۷ روز پشت‌سرهم تمرین کن",f:function(d,s){return s.best>=7}},
+{id:"s30",i:"🏆",t:"سی‌روزه",d:"۳۰ روز پشت‌سرهم تمرین کن",f:function(d,s){return s.best>=30}},
+{id:"p80",i:"🥇",t:"نمره بالا",d:"در یک آزمون نمره ۸۰٪ یا بیشتر بگیر",f:function(d){return !!d.f.p80}},
+{id:"p100",i:"💎",t:"بی‌نقص",d:"در یک آزمون (حداقل ۱۰ سوال) نمره کامل بگیر",f:function(d){return !!d.f.p100}},
+{id:"ex10",i:"📚",t:"پرکار",d:"۱۰ آزمون بده",f:function(d){return d.c>=10}},
+{id:"q100",i:"🧠",t:"صد سوال",d:"به ۱۰۰ سوال پاسخ بده",f:function(d){return tsum(d)>=100}},
+{id:"mock",i:"🎓",t:"آزمون جامع",d:"یک آزمون جامع را کامل بده",f:function(d){return d.m>=1}},
+{id:"master",i:"🏅",t:"مسلط",d:"در یک موضوع با حداقل ۱۰ سوال، ۸۰٪ یا بیشتر بگیر",f:function(d){return Object.keys(d.t).some(function(l){var o=d.t[l];return o.n>=10&&o.ok/o.n>=.8})}},
+{id:"all5",i:"🌟",t:"همه‌فن‌حریف",d:"حداقل ۵ موضوع مختلف را تمرین کن",f:function(d){return Object.keys(d.t).filter(function(l){return d.t[l].n>=3}).length>=5}},
+{id:"iv",i:"🎤",t:"مصاحبه‌گر",d:"یک مصاحبه را در شبیه‌ساز مصاحبه تمام کن",f:function(){return ivCount()>=1}}
+];
+function pLoad(){
+  var d=null;try{d=JSON.parse(localStorage.getItem(PK)||"null")}catch(e){}
+  if(!d||!d.days||!d.h||!d.t)return{days:[],h:[],t:{},x:0,b:[],f:{},m:0,c:0};
+  if(typeof d.x!=="number"){
+    var ok=0;Object.keys(d.t).forEach(function(l){ok+=d.t[l].ok});
+    d.c=d.h.length;d.m=0;d.f={};d.h.forEach(function(r){if(r.p>=80)d.f.p80=1;if(r.p>=100)d.f.p100=1});
+    d.x=d.h.length*20+ok*5+d.days.length*10;d.b=[];
+    d.b=evalBadges(d);pSave(d);
+  }
+  d.b=d.b||[];d.f=d.f||{};d.m=d.m||0;d.c=d.c||d.h.length;
+  return d;
+}
+function pSave(d){try{localStorage.setItem(PK,JSON.stringify(d))}catch(e){}}
+function evalBadges(d){var s=streakOf(d.days);return BD.filter(function(b){return b.f(d,s)}).map(function(b){return b.id})}
+function earned(d){var a=evalBadges(d);d.b.forEach(function(k){if(a.indexOf(k)<0)a.push(k)});return a}
+function dkey(dt){var m=dt.getMonth()+1,d=dt.getDate();return dt.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(d<10?"0":"")+d}
+function streakOf(days){
+  var set={};days.forEach(function(k){set[k]=1});
+  var t=new Date(),c=new Date(t.getFullYear(),t.getMonth(),t.getDate()),n=0;
+  if(!set[dkey(c)])c.setDate(c.getDate()-1);
+  while(set[dkey(c)]){n++;c.setDate(c.getDate()-1)}
+  var best=0,run=0,prev=null;
+  days.slice().sort().forEach(function(k){var p=k.split("-"),dt=new Date(+p[0],+p[1]-1,+p[2]);
+    run=(prev&&Math.round((dt-prev)/864e5)===1)?run+1:1;if(run>best)best=run;prev=dt});
+  return{cur:n,best:Math.max(best,n),today:!!set[dkey(new Date())]}
+}
+function topicOf(q){return q.f&&NAME[q.f]?NAME[q.f]:q.c}
+function idOfTopic(l){return Object.keys(NAME).filter(function(k){return NAME[k]===l})[0]||null}
+function recordResult(ok,bad,no,pct){
+  if(__rec)return __rec;
+  var d=pLoad(),tk=dkey(new Date()),answered=ok+bad,gain=0,newDay=false,oldLv=lvOf(d.x).i,newB=[];
+  if(answered>0){
+    newDay=d.days.indexOf(tk)<0;
+    if(newDay)d.days=d.days.concat(tk).sort().slice(-400);
+    d.h=d.h.concat({d:tk,ts:Date.now(),n:mock?"آزمون جامع":(NAME[sel]||"آزمون"),p:pct}).slice(-60);
+    d.c++;
+    Q.forEach(function(q,k){if(ans[k]===null)return;var l=topicOf(q),o=d.t[l]||(d.t[l]={ok:0,n:0});o.n++;if(ans[k]===q.a)o.ok++});
+    if(pct>=80)d.f.p80=1;
+    if(pct>=100&&Q.length>=10)d.f.p100=1;
+    if(mock&&answered>=15)d.m++;
+    gain=20+5*ok+(newDay?10:0)+(pct>=80?20:0);
+    d.x+=gain;
+    var now=evalBadges(d);
+    newB=BD.filter(function(b){return now.indexOf(b.id)>-1&&d.b.indexOf(b.id)<0});
+    newB.forEach(function(b){d.b.push(b.id)});
+    pSave(d);
+  }
+  var st=streakOf(d.days),lv=lvOf(d.x);
+  __rec={streak:st.cur,best:st.best,counted:answered>0,gain:gain,lvl:lv,lvUp:lv.i>oldLv,newB:newB};
+  return __rec;
+}
+function reportCard(){
+  var d=pLoad(),st=streakOf(d.days);
+  if(!d.h.length)return '<div class="rc"><div class="rch"><span>📊 کارنامه من</span></div><p class="mute" style="text-align:center">اولین آزمونت را بده تا کارنامه و استریک روزانه‌ات ساخته شود. هر روز تمرین کنی، شعله‌ات روشن می‌ماند <span class="fl2">🔥</span></p></div>';
+  var avg=Math.round(d.h.reduce(function(a,x){return a+x.p},0)/d.h.length),best=Math.max.apply(null,d.h.map(function(x){return x.p}));
+  var wk="",t=new Date();
+  for(var i=6;i>=0;i--){var c=new Date(t.getFullYear(),t.getMonth(),t.getDate()-i);wk+='<span class="wd'+(d.days.indexOf(dkey(c))>-1?" on":"")+'">'+WD[c.getDay()]+'</span>'}
+  var rows=Object.keys(d.t).map(function(l){var o=d.t[l];return{l:l,n:o.n,p:Math.round(o.ok/o.n*100)}}).filter(function(r){return r.n>=3}).sort(function(a,b){return a.p-b.p});
+  var weak=rows.filter(function(r){return r.p<70&&idOfTopic(r.l)})[0];
+  var note=st.cur===0?"امروز یک آزمون بده تا شعله روشن شود":(!st.today?"امروز هم تمرین کن تا استریکت نپرد":"عالی! تمرین امروزت ثبت شد");
+  return '<div class="rc"><div class="rch"><span>📊 کارنامه من</span><button class="rx" id="rcx">پاک کردن</button></div>'
+  +'<div class="rk"><div><b><span class="fl2">🔥</span> '+fa(st.cur)+'</b>روز پشت‌سرهم</div><div><b>'+fa(avg)+'٪</b>میانگین نمره</div><div><b>'+fa(best)+'٪</b>بهترین نمره</div></div>'
+  +'<div class="wk">'+wk+'</div><div class="rcn">'+note+' · رکورد استریک: '+fa(st.best)+' روز · '+fa(d.h.length)+' آزمون</div>'
+  +(rows.length?'<h3 class="ct">نقاط قوت و ضعف</h3>'+rows.slice().reverse().slice(0,6).map(function(r){return '<div class="tb"><div class="t"><span>'+r.l+'</span><span>'+fa(r.p)+'٪</span></div><div class="r"><i style="width:'+r.p+'%"></i></div></div>'}).join(""):'<p class="mute" style="text-align:center;margin-top:10px">بعد از چند آزمون بیشتر، نقاط قوت و ضعفت اینجا نمایش داده می‌شود.</p>')
+  +(weak?'<button class="btn" id="rcp" data-id="'+idOfTopic(weak.l)+'" style="width:100%;margin-top:12px">🎯 تمرین نقطه ضعف: '+weak.l+'</button>':'')+'</div>';
+}
+function bindReport(){
+  [].forEach.call(document.querySelectorAll(".bg2"),function(b){b.onclick=function(){
+    var k=BD.filter(function(x){return x.id===b.dataset.b})[0],d=document.getElementById("bdesc");
+    [].forEach.call(document.querySelectorAll(".bg2"),function(o){o.classList.toggle("sel",o===b)});
+    if(k&&d)d.innerHTML=k.i+" <b>"+k.t+"</b>: "+k.d+(b.classList.contains("on")?" ✅":"")}});
+  var x=document.getElementById("rcx");
+  if(x)x.onclick=function(){if(confirm("کارنامه و استریک پاک شود؟")){try{localStorage.removeItem(PK)}catch(e){}start()}};
+  var p=document.getElementById("rcp");
+  if(p)p.onclick=function(){pick(p.dataset.id)};
+}
+function rewardBox(pr){
+  if(!pr||!pr.counted)return '';
+  var l=pr.lvl,h='<div class="rw2"><b>+'+fa(pr.gain)+' امتیاز</b> · سطح '+fa(l.i)+' «'+l.name+'»'
+  +'<div class="tb" style="margin:6px 0 0"><div class="r"><i style="width:'+(l.max?100:Math.round(l.cur/l.need*100))+'%"></i></div></div>'
+  +'<div class="mute" style="font-size:12px">'+(l.max?"به بالاترین سطح رسیده‌ای":fa(l.to)+" امتیاز تا سطح بعدی")+'</div>';
+  if(pr.lvUp)h+='<div class="up">🎉 ارتقا به سطح '+fa(l.i)+': «'+l.name+'»</div>';
+  pr.newB.forEach(function(b){h+='<div class="nb"><span>'+b.i+'</span><div><b>نشان جدید: '+b.t+'</b><small>'+b.d+'</small></div></div>'});
+  return h+'</div>';
+}
+function streakBanner(pr){
+  return (pr&&pr.streak>0?'<div class="sb"><span class="fl2">🔥</span> '+fa(pr.streak)+' روز تمرین پشت‌سرهم'+(pr.best>pr.streak?' · رکورد '+fa(pr.best):'')+'</div>':'')
+  +rewardBox(pr)
+  +'<button class="btn sh" id="shr">📸 ساخت تصویر استوری از نتیجه</button>';
+}
+function levelCard(){
+  var d=pLoad(),lv=lvOf(d.x),got=earned(d);
+  return '<div class="rc"><div class="rch"><span>🏅 سطح و نشان‌ها</span><span class="lvb">سطح '+fa(lv.i)+' · '+lv.name+'</span></div>'
+  +'<div class="tb" style="margin-top:0"><div class="t"><span>'+fa(d.x)+' امتیاز</span><span>'+(lv.max?"بالاترین سطح":fa(lv.to)+" امتیاز تا سطح بعدی")+'</span></div><div class="r"><i style="width:'+(lv.max?100:Math.round(lv.cur/lv.need*100))+'%"></i></div></div>'
+  +'<div class="bgs">'+BD.map(function(b){return '<button class="bg2'+(got.indexOf(b.id)>-1?" on":"")+'" data-b="'+b.id+'"><span>'+b.i+'</span><small>'+b.t+'</small></button>'}).join("")+'</div>'
+  +'<p class="mute" id="bdesc" style="text-align:center;margin-top:8px;min-height:26px">روی هر نشان بزن تا شرط آن را ببینی ('+fa(got.length)+' از '+fa(BD.length)+')</p></div>';
+}
+function finalCard(ok,bad,no,raw,pct,used){
+  if(!neg)return '';
+  var ded=String(Math.round(bad/3*10)/10).replace(".","٫");
+  return '<div class="rv ch"><h2 style="font-size:17px;margin-bottom:10px">کارنامه نهایی</h2><div class="rk">'
+  +'<div><b>'+fa(raw)+'٪</b>نمره خام</div><div><b>−'+fa(ded)+'</b>کسر نمره منفی</div><div><b>'+fa(pct)+'٪</b>نمره نهایی</div></div>'
+  +'<p class="mute" style="margin-top:10px;text-align:center">زمان مصرف‌شده: '+mmss(used)+' از '+mmss(TOTAL)+'</p></div>';
+}
+/* ===== تصویر استوری (۱۰۸۰×۱۹۲۰) ===== */
+function rr(x,X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
+function shareStory(pct,ok,bad,no,pr){
+  var W=1080,H=1920,title=mock?"آزمون جامع استخدامی":(NAME[sel]||"آزمون استخدامی");
+  var F=function(w,z){return w+" "+z+"px Vazirmatn,Tahoma,sans-serif"};
+  function draw(img){
+    var cv=document.createElement("canvas");cv.width=W;cv.height=H;var x=cv.getContext("2d");
+    var g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,"#111");g.addColorStop(1,"#2b2b2b");x.fillStyle=g;x.fillRect(0,0,W,H);
+    x.fillStyle="rgba(255,200,0,.14)";x.beginPath();x.arc(W-40,260,340,0,7);x.fill();x.beginPath();x.arc(0,H-300,380,0,7);x.fill();
+    x.direction="rtl";x.textAlign="center";x.textBaseline="alphabetic";
+    if(img){x.save();x.beginPath();x.arc(W/2,330,110,0,7);x.clip();x.drawImage(img,W/2-110,220,220,220);x.restore();x.lineWidth=8;x.strokeStyle="#ffc800";x.beginPath();x.arc(W/2,330,114,0,7);x.stroke()}
+    x.fillStyle="#ffc800";x.font=F(900,72);x.fillText("گرگان جاب",W/2,525);
+    x.fillStyle="#fff";x.font=F(700,50);x.fillText("نتیجه آزمون من",W/2,615);
+    x.font=F(900,50);var tw=x.measureText(title).width+110;
+    x.fillStyle="#ffc800";rr(x,W/2-tw/2,655,tw,92,46);x.fill();
+    x.fillStyle="#111";x.fillText(title,W/2,722);
+    var cx=W/2,cy=1065,R=250,col=pct>=80?"#34d27b":pct>=50?"#ffc800":"#ff7a70";
+    x.lineWidth=46;x.lineCap="round";x.strokeStyle="#3a3a3a";x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
+    if(pct>0){x.strokeStyle=col;x.beginPath();x.arc(cx,cy,R,-Math.PI/2,-Math.PI/2+Math.PI*2*pct/100);x.stroke()}
+    x.fillStyle="#fff";x.font=F(900,170);x.fillText(fa(pct)+"٪",cx,cy+60);
+    [[ok,"درست","#34d27b",300],[bad,"نادرست","#ff7a70",0],[no,"بی‌پاسخ","#aaa",-300]].forEach(function(it){
+      x.fillStyle=it[2];x.font=F(900,100);x.fillText(fa(it[0]),W/2+it[3],1440);
+      x.fillStyle="#bbb";x.font=F(600,38);x.fillText(it[1],W/2+it[3],1495)});
+    var msg=pct>=80?"عالی بود!":pct>=50?"خوب بود، ادامه بده":"تمرین کن، پیشرفت می‌کنی";
+    x.fillStyle="#fff";x.font=F(800,54);x.fillText(msg,W/2,1585);
+    if(pr&&pr.streak>0){var st="🔥 "+fa(pr.streak)+" روز تمرین پشت‌سرهم";x.font=F(800,44);var sw=x.measureText(st).width+90;
+      x.fillStyle="rgba(255,200,0,.18)";rr(x,W/2-sw/2,1625,sw,84,42);x.fill();x.fillStyle="#ffc800";x.fillText(st,W/2,1683)}
+    x.direction="ltr";x.fillStyle="#ffc800";x.font=F(900,60);x.fillText("@gorganjob",W/2,1790);
+    x.direction="rtl";x.fillStyle="#999";x.font=F(600,34);x.fillText("آزمون‌ها و رزومه‌ساز رایگان استخدامی",W/2,1845);
+    return cv}
+  function out(img,retry){
+    try{draw(img).toBlob(function(b){if(!b){alert("ساخت تصویر ممکن نشد؛ دوباره تلاش کنید.");return}showShare(b,pct)},"image/png")}
+    catch(e){if(img&&!retry)out(null,true);else alert("ساخت تصویر ممکن نشد؛ دوباره تلاش کنید.")}
+  }
+  var fl=(document.fonts&&document.fonts.load)?Promise.race([document.fonts.load("900 60px Vazirmatn"),new Promise(function(r){setTimeout(r,1500)})]):Promise.resolve();
+  fl.catch(function(){}).then(function(){
+    var im=new Image(),dn=false;function go(){if(dn)return;dn=true;out(im.complete&&im.naturalWidth?im:null)}
+    im.onload=go;im.onerror=go;im.src="logo.png";
+  });
+}
+function showShare(b,pct){
+  var url=URL.createObjectURL(b),o=document.createElement("div");o.className="ov";
+  o.innerHTML='<img src="'+url+'" alt="نتیجه آزمون"><div class="fl" style="margin:0"><button class="btn" id="sx">اشتراک‌گذاری</button><button class="btn g" id="sd">ذخیره تصویر</button><button class="btn g" id="sc">بستن</button></div><p style="color:#ccc;text-align:center;font-size:13px;line-height:1.9">تصویر را در استوری اینستاگرام بگذار و <b>@gorganjob</b> را تگ کن</p>';
+  document.body.appendChild(o);
+  function close(){URL.revokeObjectURL(url);o.remove()}
+  document.getElementById("sc").onclick=close;
+  document.getElementById("sd").onclick=function(){var a=document.createElement("a");a.href=url;a.download="gorganjob-result.png";document.body.appendChild(a);a.click();a.remove()};
+  document.getElementById("sx").onclick=function(){
+    try{var f=new File([b],"gorganjob-result.png",{type:"image/png"}),data={files:[f],title:"گرگان جاب",text:"نتیجه آزمون من در گرگان جاب: "+fa(pct)+"٪ — تو هم امتحان کن: gorganjob.github.io/resume"};
+      if(navigator.share&&navigator.canShare&&navigator.canShare(data)){navigator.share(data).catch(function(){});return}}catch(e){}
+    document.getElementById("sd").click();
+  };
+}
+
 start();
 </script>
 <script src="pwa.js" defer></script>
